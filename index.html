@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English World — Школа английского языка</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --card: rgba(255,255,255,0.92);
+  --text:#1f2328;
+  --muted:#5b6472;
+  --border:#e6e8ee;
+  --shadow: 0 15px 40px rgba(0,0,0,.15);
+  --radius: 16px;
+  --max: 1180px;
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family: Inter, Arial, sans-serif;
+  color:var(--text);
+  background: url("image/fones.png") no-repeat center center fixed;
+  background-size: cover;
+  position: relative;
+}
+
+/* размытие фона */
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background: rgba(255,255,255,0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  z-index:-1;
+}
+
+.wrap{
+  max-width:var(--max);
+  margin:0 auto;
+  padding:0 20px;
+}
+
+/* ===== ПРОЗРАЧНАЯ ПОЛОСА С ЛОГО ===== */
+.topbar{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:30px 0;
+  background: transparent; /* теперь прозрачная */
+}
+
+.logo img{
+  height:225px;
+  width:auto;
+  display:block;
+}
+
+/* ===== INTRO ===== */
+header{
+  padding:20px 0 10px;
+}
+
+.intro{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:35px;
+  box-shadow:var(--shadow);
+}
+
+.intro h1{
+  margin:0 0 15px;
+  font-family:Montserrat;
+  font-size:34px;
+}
+
+.intro p{
+  margin:0;
+  color:var(--muted);
+  line-height:1.75;
+  font-size:15px;
+}
+
+/* ===== БЛОКИ ===== */
+.block{
+  background:var(--card);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  margin:30px 0;
+  overflow:hidden;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  min-height:360px;
+}
+
+.imgPane img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
+.textPane{
+  padding:35px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:15px;
+}
+
+.textPane h2{
+  margin:0;
+  font-family:Montserrat;
+  font-size:24px;
+}
+
+.textPane p{
+  margin:0;
+  color:var(--muted);
+  line-height:1.8;
+  font-size:15px;
+}
+
+.list{
+  padding-left:20px;
+  color:var(--muted);
+  line-height:1.8;
+  font-size:14.5px;
+}
+
+.reverse .grid{
+  direction:rtl;
+}
+
+.reverse .textPane,
+.reverse .imgPane{
+  direction:ltr;
+}
+
+/* ===== ТАБЛИЦА ===== */
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:15px;
+  background:#ffffff;
+  border-radius:12px;
+  overflow:hidden;
+}
+
+th,td{
+  padding:14px;
+  border-bottom:1px solid var(--border);
+  font-size:14px;
+}
+
+th{
+  background:#f2f4f8;
+  text-transform:uppercase;
+  font-size:12px;
+  letter-spacing:.08em;
+  color:#465062;
+}
+
+td:last-child{
+  text-align:right;
+  font-weight:bold;
+}
+
+/* ===== FOOTER ===== */
+footer{
+  background:var(--card);
+  padding:40px 0;
+  margin-top:40px;
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+
+.footerGrid{
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  gap:25px;
+}
+
+footer h3{
+  margin-top:0;
+  font-family:Montserrat;
+  font-size:14px;
+}
+
+footer p{
+  color:var(--muted);
+  margin:6px 0;
+  font-size:13.5px;
+}
+
+.copy{
+  text-align:center;
+  margin-top:25px;
+  color:#777;
+  font-size:13px;
+}
+
+@media(max-width:900px){
+  .grid{grid-template-columns:1fr;}
+  .reverse .grid{direction:ltr;}
+  .footerGrid{grid-template-columns:1fr;}
+  .logo img{height:160px;}
+  .intro h1{font-size:28px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  <div class="logo">
+    <img src="image/baner.png" alt="English World">
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <div class="intro">
+      <h1>English World — школа английского языка</h1>
+      <p>
+        Современная школа английского для взрослых и детей. Мы помогаем заговорить свободно,
+        понимать носителей и уверенно использовать язык в жизни, учёбе и работе.
+        Онлайн и офлайн обучение, удобный график и реальный результат.
+      </p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section class="block">
+<div class="grid">
+<div class="imgPane"><img src="image/English_Kurs.png"></div>
+<div class="textPane">
+<h2>Курсы английского языка</h2>
+<p>
+Комплексная программа от A1 до C1. Каждое занятие включает разговорную практику,
+грамматику, новые слова и закрепление материала.
+</p>
+<ul class="list">
+<li>Малые группы и индивидуальные занятия</li>
+<li>Регулярные тесты и контроль прогресса</li>
+<li>Живое общение и реальные диалоги</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="block reverse">
+<div class="grid">
+<div class="imgPane"><img src="image/Full_english.png"></div>
+<div class="textPane">
+<h2>Английский с нуля</h2>
+<p>
+Идеально для начинающих. Пошаговое обучение без перегруза:
+от алфавита до уверенных предложений.
+</p>
+<ul class="list">
+<li>Простая и понятная подача</li>
+<li>Быстрый выход в разговор</li>
+<li>Поддержка преподавателя</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="block">
+<div class="grid">
+<div class="imgPane"><img src="image/online_leson.png"></div>
+<div class="textPane">
+<h2>Онлайн обучение</h2>
+<p>
+Учитесь из любой точки мира. Живые уроки через видеосвязь,
+интерактивные материалы и домашние задания.
+</p>
+<ul class="list">
+<li>Гибкий график</li>
+<li>Записи занятий</li>
+<li>Материалы в электронном формате</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="block reverse">
+<div class="grid">
+<div class="imgPane"><img src="image/for_kids.png"></div>
+<div class="textPane">
+<h2>Английский для детей</h2>
+<p>
+Игровой формат обучения, который помогает детям легко
+осваивать лексику и разговорные фразы.
+</p>
+<ul class="list">
+<li>Интерактивные задания</li>
+<li>Мини-группы</li>
+<li>Отчёты родителям</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="block">
+<div class="grid">
+<div class="imgPane"><img src="image/speaking_english_Buisness.png"></div>
+<div class="textPane">
+<h2>Бизнес-английский</h2>
+<p>
+Для карьерного роста и работы с международными партнёрами.
+Учимся проводить переговоры и писать деловые письма.
+</p>
+<ul class="list">
+<li>Переговоры и презентации</li>
+<li>Деловая переписка</li>
+<li>Практика реальных кейсов</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="block reverse">
+<div class="grid">
+<div class="imgPane"><img src="image/speaking_english.png"></div>
+<div class="textPane">
+<h2>Разговорный английский</h2>
+<p>
+Максимум speaking-практики. Помогаем преодолеть языковой барьер
+и начать говорить свободно.
+</p>
+<ul class="list">
+<li>Разговорные клубы</li>
+<li>Живые диалоги</li>
+<li>Повышение уверенности</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="block">
+<div class="grid">
+<div class="imgPane"><img src="image/buy_to_card.png"></div>
+<div class="textPane">
+<h2>Оплата и тарифы</h2>
+<table>
+<tr><th>Вариант</th><th>Цена</th></tr>
+<tr><td>1 занятие</td><td>350 грн</td></tr>
+<tr><td>5 занятий</td><td>1600 грн</td></tr>
+<tr><td>10 занятий</td><td>3000 грн</td></tr>
+<tr><td>Месяц обучения</td><td>5200 грн</td></tr>
+</table>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+<div class="footerGrid">
+<div>
+<h3>Контакты</h3>
+<p>+38 (067) 000-12-34</p>
+<p>Telegram: @english_world_school</p>
+</div>
+<div>
+<h3>Адрес</h3>
+<p>г. Киев</p>
+<p>ул. Education Street, 12</p>
+</div>
+<div>
+<h3>График</h3>
+<p>Пн–Пт: 10:00 – 19:00</p>
+<p>Сб: 11:00 – 15:00</p>
+</div>
+</div>
+<div class="copy">© 2026 English World</div>
+</div>
+</footer>
+
+</body>
+</html>
